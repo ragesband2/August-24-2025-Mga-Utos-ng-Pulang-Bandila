@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mga Utos ng Pulang Bandila</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+            font-style: italic;
+        }
+        
+        .commandments {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        
+        .commandment {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            padding: 15px;
+            border-radius: 15px;
+            background-color: #fff;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+        }
+        
+        .commandment:hover {
+            transform: translateY(-5px);
+            background-color: #f8f9fa;
+        }
+        
+        .emoji {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        
+        .number {
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 5px;
+        }
+        
+        .summary-section {
+            border-top: 2px solid #eee;
+            padding-top: 30px;
+            text-align: center;
+        }
+        
+        .summary-title {
+            font-size: 1.5rem;
+            color: #333;
+            margin-bottom: 20px;
+        }
+        
+        .summary-emoji {
+            font-size: 4rem;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+        
+        .summary-emoji:hover {
+            transform: scale(1.1);
+        }
+        
+        .hidden-text {
+            display: none;
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            line-height: 1.6;
+        }
+        
+        @media (max-width: 600px) {
+            .commandments {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚩 Mga Utos ng Pulang Bandila</h1>
+        <p class="subtitle">I-click ang anumang emoji para marinig ang payo ng AI • I-click ang emoji ng buod para sa mga pangunahing punto</p>
+        
+        <div class="commandments">
+            <!-- Utos 1 -->
+            <div class="commandment" data-commandment="1">
+                <div class="emoji">🚫</div>
+                <div class="number">1.</div>
+                <div>Huwag na mag-stalk ng kanilang social media!</div>
+            </div>
+            
+            <!-- Utos 2 -->
+            <div class="commandment" data-commandment="2">
+                <div class="emoji">💔</div>
+                <div class="number">2.</div>
+                <div>Tanggapin na opisyal na tapos na</div>
+            </div>
+            
+            <!-- Utos 3 -->
+            <div class="commandment" data-commandment="3">
+                <div class="emoji">⏳</div>
+                <div class="number">3.</div>
+                <div>Ang paggaling ay tumatagal ng oras</div>
+            </div>
+            
+            <!-- Utos 4 -->
+            <div class="commandment" data-commandment="4">
+                <div class="emoji">👥</div>
+                <div class="number">4.</div>
+                <div>Palibutin mo ang iyong sarili ng mga sumusuporta</div>
+            </div>
+            
+            <!-- Utos 5 -->
+            <div class="commandment" data-commandment="5">
+                <div class="emoji">🎯</div>
+                <div class="number">5.</div>
+                <div>Ituro ang iyong mga layunin</div>
+            </div>
+            
+            <!-- Utos 6 -->
+            <div class="commandment" data-commandment="6">
+                <div class="emoji">❤️</div>
+                <div class="number">6.</div>
+                <div>I-prioritisahan ang pag-ibig sa sarili</div>
+            </div>
+            
+            <!-- Utos 7 -->
+            <div class="commandment" data-commandment="7">
+                <div class="emoji">🧠</div>
+                <div class="number">7.</div>
+                <div>Ang panggagamot sa sakit sa pag-iisip muna</div>
+            </div>
+            
+            <!-- Utos 8 -->
+            <div class="commandment" data-commandment="8">
+                <div class="emoji">📵</div>
+                <div class="number">8.</div>
+                <div>Regla ng limitadong/walang kontak</div>
+            </div>
+            
+            <!-- Utos 9 -->
+            <div class="commandment" data-commandment="9">
+                <div class="emoji">🌟</div>
+                <div class="number">9.</div>
+                <div>Maghanap ng bagong katuwaan</div>
+            </div>
+            
+            <!-- Utos 10 -->
+            <div class="commandment" data-commandment="10">
+                <div class="emoji">✨</div>
+                <div class="number">10.</div>
+                <div>Ikaw ay karapat-dapat ng mas magandang bagay</div>
+            </div>
+        </div>
+        
+        <div class="summary-section">
+            <h2 class="summary-title">Buod at mga Pangunahing Punto</h2>
+            <div class="summary-emoji" id="summaryEmoji">📜</div>
+            <div class="hidden-text" id="summaryText">
+                Ang mga utos na ito ay nagpaparreminder sa iyo na prioritisin ang iyong kabutihan matapos ang pagkabigo sa pag-ibig. Huwag na huwag na umikot sa nakaraan, fokusin ang paglago, at tandaan ang iyong halaga! Ang paggaling ay hindi tuwid, pero bawat hakbang pasulong ay mahalaga. Ikaw ay kaya mo!
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Speech Synthesis Setup
+        const synth = window.speechSynthesis;
+        
+        // Utos na teksto (Tagalog)
+        const commandmentTexts = [
+            "Huwag na mag-stalk ng kanilang social media! Ito lamang ay nakakasakit sa iyo.",
+            "Tanggapin na opisyal na tapos na ang relasyon. Ang pagtanggi ay nagpapanatili ng sakit.",
+            "Bigyan mo ang iyong sarili ng oras para magpagaling. Ang paggaling ay hindi agad-agad.",
+            "Palibutin mo ang iyong sarili ng mga taong positibo na umaangat sayo.",
+            "Ituro ang iyong mga layunin sa halip na pakinggan kung ano ginagawa nila.",
+            "Praktisahin ang pag-ibig sa sarili araw-araw. Ikaw ay karapat-dapat ng kaligayahan.",
+            "Alagaan ang iyong panggagamot sa sakit sa pag-iisip. Ang terapiya ay makakatulong kung kinakailangan.",
+            "Limitahan ang kontak sa iyong ex. Walang tawag, walang mensahe, walang pagbisita.",
+            "Hanapin ang bagong mga libangan at aktibidad na nagbibigay sa iyo ng katuwaan.",
+            "Tandaan na ikaw ay karapat-dapat ng isang tao na nagmamahal sa iyo nang buo."
+        ];
+        
+        // Buod na teksto (Tagalog)
+        const summaryText = "Ang mga utos na ito ay nagpaparreminder sa iyo na prioritisin ang iyong kabutihan matapos ang pagkabigo sa pag-ibig. Huwag na huwag na umikot sa nakaraan, fokusin ang paglago, at tandaan ang iyong halaga! Ang paggaling ay hindi tuwid, pero bawat hakbang pasulong ay mahalaga. Ikaw ay kaya mo!";
+        
+        // Magdagdag ng mga event listener sa mga utos
+        document.querySelectorAll('.commandment').forEach(commandment => {
+            commandment.addEventListener('click', function() {
+                const index = parseInt(this.dataset.commandment) - 1;
+                speakText(commandmentTexts[index]);
+                
+                // Visual feedback
+                this.style.transform = 'scale(0.95)';
+                setTimeout(() => {
+                    this.style.transform = '';
+                }, 200);
+            });
+        });
+        
+        // Magdagdag ng event listener sa emoji ng buod
+        document.getElementById('summaryEmoji').addEventListener('click', function() {
+            speakText(summaryText);
+            document.getElementById('summaryText').classList.toggle('hidden-text');
+            
+            // Visual feedback
+            this.style.transform = 'scale(0.9)';
+            setTimeout(() => {
+                this.style.transform = '';
+            }, 200);
+        });
+        
+        // Function para magsalita ng teksto
+        function speakText(text) {
+            // I-cancel ang anumang kasalukuyang salita
+            synth.cancel();
+            
+            // Lumikha ng speech utterance
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.rate = 0.9; // Bahagyang mabagal para malinaw
+            utterance.pitch = 1.1; // Bahagyang mataas na tono para sa kaibigan na tono
+            
+            // Salitain ang teksto
+            synth.speak(utterance);
+        }
+        
+        // Opsyonal: Dagdagan ng suporta sa keyboard
+        document.addEventListener('keydown', function(e) {
+            if (e.key >= '1' && e.key <= '0') {
+                const index = parseInt(e.key) - 1;
+                if (index >= 0 && index < commandmentTexts.length) {
+                    speakText(commandmentTexts[index]);
+                }
+            } else if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                speakText(summaryText);
+                document.getElementById('summaryText').classList.toggle('hidden-text');
+            }
+        });
+    </script>
+</body>
+</html>
